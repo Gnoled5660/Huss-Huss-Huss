@@ -1,2 +1,1 @@
-# Huss-Huss-Huss
-Website HUSS HUSS HUSS
+# Everybody goes partying except me
